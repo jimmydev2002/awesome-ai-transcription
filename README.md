@@ -118,6 +118,7 @@ Native apps for transcription on desktop and mobile.
 | [Aiko](https://sindresorhus.com/aiko) | macOS, iOS | Yes | On-device, by sindresorhus |
 | [Superwhisper](https://superwhisper.com) | macOS | Yes | Voice-to-text input, dictation replacement |
 | [Vibe](https://thewh1teagle.github.io/vibe/) | Windows, macOS, Linux | Yes | Open-source transcription app |
+| [ReMynd](https://remyndai.com) | macOS | Yes | Local audio transcription; local photographic memory for you and your AI agents, with MCP support |
 
 ## Libraries & SDKs
 
