@@ -244,6 +244,7 @@ Tools and metrics for evaluating transcription quality.
 - [kaldialign](https://github.com/pzelasko/kaldialign) - Fast WER computation with alignment.
 - [Whisper Normalizer](https://github.com/openai/whisper/blob/main/whisper/normalizers/) - Text normalization for fair WER comparison.
 - [ESB Benchmark](https://huggingface.co/datasets/esb/datasets) - End-to-end Speech Benchmark for ASR evaluation.
+- [speech-to-text-benchmark](https://github.com/modulate-ai/speech-to-text-benchmark) - Reproducible WER, latency, and cost benchmark for Velma, Deepgram, AssemblyAI, Chirp 3, and whisper.cpp on LibriSpeech, VoxPopuli, and Common Voice.
 
 ## Research Papers
 
